@@ -1,0 +1,9 @@
+____________XYZ Airlines________________
+_____________Ticket____________________
+_______________________________________
+Customer ID:123
+Customer Name:bgd
+Customer Gender:male
+	Description
+Destination		 
+Flight cost :		0

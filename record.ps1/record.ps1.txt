@@ -1,0 +1,12 @@
+Start-Process "C:\Program Files\obs-studio\bin\64bit\obs64.exe"
+
+Start-Sleep -Seconds 5
+
+Add-Type -AssemblyName System.Windows.Forms
+[System.Windows.Forms.SendKeys]::SendWait("^+{F9}")
+
+Start-Sleep -Seconds 20
+
+[System.Windows.Forms.SendKeys]::SendWait("^+{F10}")
+
+Stop-Process -Name obs64 -Force
